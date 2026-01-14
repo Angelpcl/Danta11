@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <img src="Imagens/logo/logo.png" alt="Logo Danta11" class="brand-logo">
+  <title>Danta11 — Clínica Dental</title>
+  <meta name="description" content="Clínica dental: brackets, alineadores, implantes. Agenda por WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="Imagens/logo/logo.png" alt="Danta11 logo" class="brand-logo">
+        <span class="brand-name">Danta11</span>
+      </a>
+
+      <button id="navToggle" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav id="mainNav" class="main-nav" aria-label="Navegación principal">
+        <ul class="menu">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#sobre">Sobre mí</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="calendario.html">Calendario</a></li>
+        </ul>
+      </nav>
+
+      <div class="actions">
+        <a class="btn btn-ghost" href="auth/login.php">Iniciar sesión</a>
+        <a class="btn btn-primary" href="#contacto">Agendar</a>
+      </div>
+    </div>
+
+    <!-- menu móvil -->
+    <div id="mobileMenu" class="mobile-menu" hidden>
+      <ul>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#sobre">Sobre mí</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="calendario.html">Calendario</a></li>
+        <li><a href="auth/login.php">Iniciar sesión</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- HERO -->
+    <section class="hero" style="background-image: url('Imagens/portada/fondo.jpg');">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="kicker">Odontología moderna y cercana</p>
+          <h1>Tu sonrisa, nuestra prioridad</h1>
+          <p class="lead">Brackets, alineadores, implantes y estética dental con trato humano y tecnología actual.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="https://wa.me/5210000000000" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+            <a class="btn btn-ghost" href="#servicios">Ver tratamientos</a>
+          </div>
+          <p class="muted small">Horario: Lun–Sáb · 9:00–19:00</p>
+        </div>
+
+        <div class="hero-media" aria-hidden="true">
+          <img src="Imagens/portada/Portada-Danta-FB-removebg-preview.png" alt="Imagen portada">
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="section container">
+      <h2 class="section-title">Servicios</h2>
+      <p class="section-sub">Tratamientos pensados en tu bienestar.</p>
+
+      <div class="grid services-grid">
+        <article class="card service-card">
+          <img src="Imagens/tratamientos/brackets (1).png" alt="Brackets">
+          <h3>Brackets</h3>
+          <p>Alineación eficiente con opciones estéticas.</p>
+          <a class="link" href="servicios/brackets.html">Más información →</a>
+        </article>
+
+        <article class="card service-card">
+          <img src="Imagens/tratamientos/image-removebg-preview (1).png" alt="Alineadores">
+          <h3>Alineadores</h3>
+          <p>Tratamiento invisible, cómodo y removible.</p>
+          <a class="link" href="servicios/alineadores.html">Más información →</a>
+        </article>
+
+        <article class="card service-card">
+          <img src="Imagens/tratamientos/b93d28ad0cb9d4e715a2fb96481e0538.jpg" alt="Implantes">
+          <h3>Implantes</h3>
+          <p>Reemplazo seguro para recuperar función y estética.</p>
+          <a class="link" href="servicios/implantes.html">Más información →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre" class="section about container">
+      <img class="about-photo" src="Imagens/about/Foto de perfil Danta.jpg" alt="Dra. Nombre Apellido">
+      <div class="about-text">
+        <h2 class="section-title">Sobre mí</h2>
+        <p class="muted">Dra. Nombre Apellido — Especialista en ortodoncia y rehabilitación oral. Más de 10 años de experiencia y enfoque en trato humano y resultados duraderos.</p>
+        <ul class="list">
+          <li>✔ Certificación en alineadores transparentes</li>
+          <li>✔ Diagnóstico digital</li>
+          <li>✔ Protocolos de bioseguridad</li>
+        </ul>
+        <div style="margin-top:1rem;">
+          <a class="btn btn-primary" href="#contacto">Solicitar valoración</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section id="testimonios" class="section container">
+      <h2 class="section-title">Testimonios</h2>
+      <div class="grid reviews-grid">
+        <blockquote class="review card">
+          <p>“Explicaron todo con calma. Resultado excelente.”</p>
+          <footer class="muted">— Paola G.</footer>
+        </blockquote>
+        <blockquote class="review card">
+          <p>“Los alineadores son cómodos y casi invisibles.”</p>
+          <footer class="muted">— Luis M.</footer>
+        </blockquote>
+        <blockquote class="review card">
+          <p>“Volví a sonreír con confianza. Muy recomendada.”</p>
+          <footer class="muted">— Karla R.</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section container">
+      <h2 class="section-title">Contacto</h2>
+      <div class="contact-grid">
+        <form class="contact-form" action="#" method="post">
+          <label>
+            <span>Nombre</span>
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            <span>Teléfono o email</span>
+            <input type="text" name="contact" required>
+          </label>
+          <label>
+            <span>Mensaje</span>
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Enviar</button>
+        </form>
+
+        <div class="map-panel card" aria-hidden="true">
+          <div class="map-placeholder">Mapa de ubicación (incrusta iframe de Google Maps)</div>
+          <ul class="contact-info">
+            <li>📍 Calle Ejemplo 123, Ciudad</li>
+            <li>📞 (222) 000 0000</li>
+            <li>✉️ contacto@danta11.com</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand-footer">
+        <img src="Imagens/logo/logo.png" alt="Danta11 logo" height="28">
+        <span>Danta11</span>
+      </div>
+      <small class="muted">© <span id="year"></span> Danta11. Todos los derechos reservados.</small>
+      <div class="social">
+        <a href="#" aria-label="Instagram"><img src="Imagens/Social/instagram (1).png" alt="Instagram" height="22"></a>
+        <a href="#" aria-label="Facebook"><img src="Imagens/Social/facebook.png" alt="Facebook" height="22"></a>
+        <a href="#" aria-label="WhatsApp"><img src="Imagens/Social/whatsapp.png" alt="WhatsApp" height="22"></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a class="wa-fab" href="https://wa.me/5210000000000" target="_blank" rel="noopener" aria-label="Abrir WhatsApp">
+    <img src="Imagens/Social/logos--whatsapp-icon.svg" alt="WhatsApp" height="18"> <span>WhatsApp</span>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

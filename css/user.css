@@ -1,0 +1,330 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Variables de Color (Verde Menta Dominante) */
+:root {
+    --color_primary: #6de1e2; /* VERDE MENTA (Acento y bordes) */
+    --color_secondary: #264653; /* Azul Oscuro (Texto, Botones principales) */
+    --color_text-light: #485663; 
+    --sidebar-color: #34495e; 
+    --sidebar-hover: #4e6a84;
+    --background-light: #f4f6f9;
+    --text-dark: #333;
+    --white: #ffffff;
+}
+ 
+/* Reset y Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+ 
+body {
+    background-color: var(--background-light);
+    color: var(--text-dark);
+    min-height: 100vh;
+}
+ 
+/* Layout */
+.dashboard {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+ 
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background-color: var(--sidebar-color);
+    padding: 2rem 1rem;
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+ 
+.sidebar-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+ 
+.sidebar-header h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color_primary); /* VERDE MENTA */
+    text-shadow: 1px 1px 1px #00000030;
+}
+ 
+.sidebar-header p {
+    margin-top: 5px;
+    font-weight: 400;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+ 
+/* Sidebar Nav */
+.sidebar nav ul {
+    list-style: none;
+    padding: 0;
+}
+ 
+.sidebar nav ul li {
+    margin-bottom: 0.5rem;
+}
+ 
+.sidebar nav ul li a {
+    display: flex;
+    align-items: center;
+    padding: 0.8rem 1rem;
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+ 
+.sidebar nav ul li a i {
+    margin-right: 10px;
+    width: 20px;
+}
+ 
+.sidebar nav ul li a:hover,
+.sidebar nav ul li.active a {
+    background-color: var(--color_secondary); /* Fondo oscuro para contraste */
+    color: var(--color_primary); /* Texto VERDE MENTA */
+    box-shadow: 0 2px 10px rgba(109, 225, 226, 0.5); /* Sombra Verde Menta */
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 2rem;
+    background-color: var(--white);
+    overflow-y: auto;
+}
+
+.main-content header h1 {
+    font-size: 2.2rem;
+    color: var(--color_secondary);
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid var(--background-light);
+    padding-bottom: 10px;
+}
+
+/* Tarjetas de Estadísticas (Admin) */
+.stats {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 2rem;
+}
+
+.stat-card {
+    background: var(--background-light);
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid var(--color_primary); /* VERDE MENTA */
+    transition: transform 0.3s;
+}
+.stat-card:hover {
+    transform: translateY(-3px);
+}
+
+.stat-card h3 {
+    font-size: 2.5rem;
+    color: var(--color_primary); /* VERDE MENTA */
+    margin-bottom: 5px;
+}
+
+/* Secciones de Contenido */
+.content-section {
+    background-color: var(--background-light);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 2rem;
+}
+
+.content-section h2 {
+    font-size: 1.5rem;
+    color: var(--color_secondary);
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+th {
+    background-color: var(--color_secondary); 
+    color: white;
+    font-weight: 600;
+}
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Formularios */
+.form-group-dash {
+    margin-bottom: 15px;
+}
+
+.form-group-dash input, .form-group-dash select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.btn-action {
+    background-color: var(--color_secondary); /* Botón oscuro principal */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+.btn-action:hover {
+    background-color: #1a2936; 
+}
+
+.btn-cancel {
+    background-color: #e74c3c;
+    transition: background 0.3s;
+}
+.btn-cancel:hover {
+    background-color: #c0392b;
+}
+
+/* Alertas */
+.alert-success {
+    background-color: #d8f5f5; /* Fondo muy claro de Verde Menta */
+    color: #0b7a7a;
+    border: 1px solid #6de1e2; /* Borde Verde Menta */
+}
+
+/* Estados de Citas */
+.status-programada { color: var(--color_secondary); font-weight: 600; }
+.status-cancelada { color: #e74c3c; font-weight: 600; }
+.status-completada { color: #2ecc71; font-weight: 600; }
+
+/* ---------------------------------------------------- */
+/* --- ESTILOS DE PERFIL (Tarjeta Burbuja) --- */
+/* ---------------------------------------------------- */
+
+.profile-card-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    background: #fdfdfd; 
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    padding: 30px;
+    margin-bottom: 2rem;
+}
+
+.photo-upload-card {
+    flex: 0 0 250px; 
+    text-align: center;
+    padding: 0;
+}
+
+/* La BURBUJA de la foto */
+.profile-photo-wrapper {
+    width: 150px; 
+    height: 150px; 
+    border-radius: 50%; 
+    overflow: hidden; 
+    margin: 0 auto 20px; 
+    border: 3px solid var(--color_primary); /* VERDE MENTA */
+    box-shadow: 0 0 15px rgba(109, 225, 226, 0.7); /* Sombra VERDE MENTA FUERTE */
+    transition: transform 0.3s;
+}
+
+.profile-photo-wrapper:hover {
+    transform: scale(1.05);
+}
+
+.profile-photo-wrapper img {
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover;
+}
+
+/* Estilos de Subida de Archivo (Botón Estilizado) */
+.file-upload-wrapper {
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+    margin-bottom: 10px;
+    line-height: 0;
+}
+
+.file-upload-wrapper input[type=file] {
+    font-size: 100px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 0; 
+    cursor: pointer;
+    width: 100%; 
+    height: 100%; 
+    z-index: 10; 
+}
+
+.file-upload-button {
+    background-color: var(--color_secondary);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+.file-upload-button:hover {
+    background-color: #1a2936;
+}
+
+/* Estilos de la sección de Datos de Contacto */
+.contact-data-section {
+    flex: 1;
+    min-width: 300px;
+    background-color: transparent; 
+    padding: 0; 
+    box-shadow: none;
+}
+
+@media (max-width: 768px) {
+    .dashboard {
+        flex-direction: column;
+    }
+    /* ... (Resto de media query) ... */
+    .profile-card-container {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+    .photo-upload-card {
+        flex: 1 1 100%;
+    }
+    .contact-data-section {
+        flex: 1 1 100%;
+        text-align: center;
+        padding-top: 20px;
+    }
+}

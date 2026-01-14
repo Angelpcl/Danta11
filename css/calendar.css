@@ -1,0 +1,145 @@
+/* --- Variables de Color Temáticas --- */
+:root {
+    --color-primary: #6de1e2;   /* Verde Menta (Acento principal) */
+    --color-dark: #264653;      /* Azul Oscuro (Contraste y texto) */
+    
+    /* Colores Temáticos de Disponibilidad */
+    --color-azul: #42a5f5;      /* Azul Cholula */
+    --color-amarillo: #ffb300;  /* Amarillo Huejotzingo */
+    --color-verde: #66bb6a;     /* Verde Ozolco */
+    --color-naranja: #ff7043;   /* Naranja Tlaxcala */
+    
+    --slot-height: 50px; /* Altura de cada celda de 1 hora */
+    --border-light: #e0e0e0;
+}
+
+/* Contenedor principal que da el efecto minimalista (sombra y fondo blanco) */
+.calendar-container {
+    max-width: 1300px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1); /* Sombra elegante */
+}
+
+/* Título */
+.calendar-container h1 {
+    text-align: center;
+    color: var(--color-dark);
+    margin-bottom: 2rem;
+    font-size: 2.2rem;
+}
+
+/* Encabezado de Navegación (Botones de Anterior/Siguiente) */
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: #f4f4f4; /* Fondo claro para destacarse */
+    border-radius: 8px;
+}
+
+.calendar-header button {
+    background: var(--color-dark);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+/* --- CUADRÍCULA DE HORARIOS (TIME SLOT GRID) --- */
+.schedule-grid {
+    display: grid;
+    /* 80px para la columna de horas, y 7 columnas iguales para los días */
+    grid-template-columns: 80px repeat(7, 1fr); 
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Encabezados de Días (Lunes, Martes, etc.) */
+.day-header {
+    text-align: center;
+    font-weight: bold;
+    padding: 1rem 0.5rem;
+    background: var(--color-dark);
+    color: white;
+    font-size: 0.9rem;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Etiqueta de Hora (Columna 1) */
+.time-label {
+    grid-column: 1;
+    font-weight: 500;
+    font-size: 0.8rem;
+    background: #f9f9f9;
+    padding: 0.5rem;
+    text-align: right;
+    border-top: 1px solid var(--border-light);
+    line-height: var(--slot-height);
+}
+
+/* Celda base donde van los eventos/citas */
+.schedule-cell {
+    position: relative;
+    border-right: 1px solid var(--border-light);
+    border-top: 1px solid var(--border-light);
+    height: var(--slot-height);
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Bloques de Citas (Con los colores de Cholula, Huejotzingo, etc.) */
+.appointment-block {
+    position: absolute;
+    width: 95%;
+    left: 2.5%;
+    padding: 5px;
+    border-radius: 5px;
+    color: white;
+    overflow: hidden;
+    font-size: 0.7rem;
+    line-height: 1.2;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+    z-index: 10;
+    cursor: help; 
+    text-shadow: 0 0 1px rgba(0, 0, 0, 0.5); 
+}
+
+/* Definición de los colores */
+.color-azul { background-color: var(--color-azul); } 
+.color-amarillo { background-color: var(--color-amarillo); } 
+.color-verde { background-color: var(--color-verde); } 
+.color-naranja { background-color: var(--color-naranja); } 
+
+/* Leyenda de Colores */
+.color-legend {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 2rem;
+    padding: 1rem;
+    background: #f9f9f9;
+    border-radius: 8px;
+    flex-wrap: wrap;
+}
+.legend-item {
+    display: flex;
+    align-items: center;
+    font-size: 0.9rem;
+    color: var(--color-dark);
+}
+.legend-box {
+    width: 15px;
+    height: 15px;
+    border-radius: 3px;
+    margin-right: 8px;
+    border: 1px solid rgba(0,0,0,0.1);
+}
